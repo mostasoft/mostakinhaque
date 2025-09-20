@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+
+
+:root {
+  --MostUsed-color: red;  /* main brand color (like red-500) */ /* hover color (like black) */
+}
