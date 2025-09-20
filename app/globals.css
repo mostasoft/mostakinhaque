@@ -5,3 +5,9 @@
 :root {
   --MostUsed-color: red;  /* main brand color (like red-500) */ /* hover color (like black) */
 }
+
+/* styles/globals.css */
+/* styles/globals.css */
+html, body {
+  overflow-x: hidden;
+}
