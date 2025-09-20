@@ -15,7 +15,7 @@ export default function Footer() {
             <h2 className="text-2xl font-bold mb-2"><span className="text-red-500">M</span>OSTAKIN</h2>
             <p className="text-sm opacity-90 leading-relaxed">
               Building modern, responsive, and scalable web solutions 
-              for businesses and individuals worldwide
+              for businesses and individuals 
             </p>
           </div>
 
