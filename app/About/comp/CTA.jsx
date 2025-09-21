@@ -15,15 +15,15 @@ export default function CallToAction() {
           href="mailto:mostasoft2@gmail.com"
           className="inline-block px-10 py-5 bg-white text-red-600 font-bold rounded-full shadow-lg hover:bg-red-50 transition"
         >
-          <MdEmail /> Let's Talk
+          <div className="flex justify-center items-center gap-1"><MdEmail /> Let's Talk</div>
+          
         </a>
         <a
           href="https://wa.me/8801328562448?text=Hi%20Mostakin%2C%20I%20came%20from%20your%20website%20and%20would%20like%20to%20work%20with%20you!"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-block  px-10 py-5 bg-white text-red-600 font-bold rounded-full shadow-lg hover:bg-red-50 transition"
-        >
-        <span className="flex"><IoLogoWhatsapp/></span>  Let's Talk 
+        ><div className="flex justify-center items-center gap-1"><IoLogoWhatsapp /> Let's Talk</div>
         </a>
 
         <a
@@ -32,7 +32,7 @@ export default function CallToAction() {
           rel="noopener noreferrer"
           className="inline-block px-10 py-5 bg-white text-red-600 font-bold rounded-full shadow-lg hover:bg-red-50 transition"
         >
-          <FaLinkedin /> Let's Talk
+          <div className="flex justify-center items-center gap-1"><FaLinkedin /> Let's Talk</div>
         </a>
       </div>
     </section>
