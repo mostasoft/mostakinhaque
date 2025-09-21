@@ -1,7 +1,6 @@
 import React from 'react'
 import Hero from './comp/Hero'
 import ExperienceStats from './comp/Experience'
-import ProjectShowcase from './comp/Project'
 import SkillsSection from './comp/skillSec'
 import Testimonials from './comp/review'
 import WorkProcess from './comp/workProcess'
@@ -13,7 +12,6 @@ const page = () => {
     <div>
       <Hero/>
       <ExperienceStats/>
-      <ProjectShowcase/>
       <SkillsSection/>
       <Testimonials/>
       <WorkProcess/>

@@ -7,6 +7,7 @@ import Project from './homeComp/projects';
 import ClientReviews from './homeComp/review';
 import Experience from './homeComp/Experience';
 import BlogSection from './homeComp/blog';
+import InteractiveProjectShowcase from './homeComp/Project';
 
 export default function Page() {
   return (
@@ -14,6 +15,7 @@ export default function Page() {
       <Hero/>
       <AboutSection/>
       <ProjectsSection/>
+      <InteractiveProjectShowcase/>
       <BlogSection/>
       <SkillsSection/>
       <Project/>

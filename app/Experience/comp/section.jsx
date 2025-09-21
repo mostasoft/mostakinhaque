@@ -43,7 +43,7 @@ const certifications = [
 
 export default function ExperiencePage() {
   return (
-    <main className="min-h-screen bg-gray-50 py-16 px-6 lg:px-20 space-y-24">
+    <main className="min-h-screen bg-gray-50 mt-17 py-16 px-6 lg:px-20 space-y-24">
       {/* Page Header */}
       <motion.div
         className="text-center"
